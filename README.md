@@ -18,8 +18,6 @@ Featured Projects
 - Diamond 
 
 
-📫 Let's Connect
+Let's Connect
 LinkedIn:https://www.linkedin.com/in/zehra-abdirizak
 Email:sahracabdirisaq937@gmail.com
-
-⭐ Open to data analyst opportunities — feel free to reach out!
