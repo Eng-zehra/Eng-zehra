@@ -4,7 +4,7 @@ Data Analyst — turning raw data into clear decisions
 
 I clean, analyze, and visualize data to help businesses make smarter decisions. I also build Machine Learning models to take insights further — from prediction to automation.
 
-🛠️ Tech Stack
+Tech Stack
 SQL | Excel | Power BI | Python | Machine Learning
 
  What I Do
