@@ -1,16 +1,25 @@
-## Hi there 👋
+👋 Hi, I'm zahra abdirizak
 
-<!--
-**Eng-zehra/Eng-zehra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst — turning raw data into clear decisions
 
-Here are some ideas to get you started:
+I clean, analyze, and visualize data to help businesses make smarter decisions. I also build Machine Learning models to take insights further — from prediction to automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tech Stack
+SQL | Excel | Power BI | Python | Machine Learning
+
+ What I Do
+- Data Analysis — clean, explore & turn messy data into insights
+- SQL — query and manage data efficiently
+- Power BI — build dashboards that tell a story
+- Python & Excel — analyze and automate workflows
+- Machine Learning — build predictive models when data needs to go further
+
+Featured Projects
+- Diamond 
+
+
+📫 Let's Connect
+LinkedIn:https://www.linkedin.com/in/zehra-abdirizak
+Email:sahracabdirisaq937@gmail.com
+
+⭐ Open to data analyst opportunities — feel free to reach out!
